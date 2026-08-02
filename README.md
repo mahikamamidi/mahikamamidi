@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Mahika Mamidi 👋
 
-<!--
-**mahikamamidi/mahikamamidi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Student Developer | AI & Machine Learning Enthusiast  
+🐍 Python Associate Certified | Building projects with Python and ML
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+
+I am passionate about exploring how artificial intelligence and emerging technologies can be applied to solve problems in science, healthcare, and the environment.
+
+My interests include:
+
+- 🧠 Artificial Intelligence & Machine Learning
+- 🩻 Computer Vision and Healthcare AI
+- 🌎 Using Technology to Solve Scientific & Environmental Challenges
+- 🔧 Robotics and Embedded systems
+
+Currently exploring:
+
+- Machine Learning with Python
+- Deep Learning
+- Computer Vision
+- Applications of AI in medicine
+
+## Connect With Me
+
+LinkedIn: https://www.linkedin.com/in/mahikamamidi113/
+Email: mahika.mamidi@gmail.com
